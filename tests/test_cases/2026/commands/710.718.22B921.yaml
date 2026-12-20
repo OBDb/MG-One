@@ -1,0 +1,7 @@
+command_id: 710.718.22B921
+test_cases:
+- expected_values:
+    ONE_GWM_ODO: 30095
+  response: |-
+    718100962B92100758F
+    7182100758F00000001
